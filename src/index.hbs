@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    {{> meta}}
+    <title>{{ title }}</title>
+</head>
+
+<body>
+    <div id="root" class="container">{{container}}</div>
+    <div class="error">
+        ERROR in × Template execution failed: Error: The partial meta could not be compiled when running in runtime-only mode
+
+        ERROR in × Error: The partial meta could not be compiled when running in runtime-only mode
+        │
+        │ - index.hbs:1044 Object.invokePartialWrapper [as invokePartial]
+        │ /Users/website/rspack-test/src/index.hbs:1044:13
+        │
+        │ - index.hbs:1484 Object.main
+        │ /Users/website/rspack-test/src/index.hbs:1484:28
+        │
+        │ - index.hbs:1148 main
+        │ /Users/website/rspack-test/src/index.hbs:1148:32
+        │
+        │ - index.hbs:1152 ret
+        │ /Users/website/rspack-test/src/index.hbs:1152:12
+        │
+        │ - index.js:791
+        │ [rspack-test]/[html-webpack-plugin]/index.js:791:16
+        │
+        │ - async Promise.all
+    </div>
+</body>
+
+</html>
